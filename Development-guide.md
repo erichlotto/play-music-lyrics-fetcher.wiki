@@ -12,8 +12,8 @@ Example: `site_modules/www.youtube.com.js`, `site_modules/play.google.com.js`, e
 `getDOMTrack()`: (String) Current track name;  
 `getDOMAlbum()`: (String) Current album name (not used right now, but the method must be present. Should return 'Unknown' if this info cannot be found in page);  
 `isDOMTrackAvailable()`: (Boolean) flag indicating if the info is available on screen (sometimes the player might be empty if there's no track playing);  
-`getDOMPosition()`: (Number) Track position, in seconds;  
-`getDOMDuration()`: (Number) Track length, in seconds;  
+`getDOMTrackPosition()`: (Number) Track position, in seconds;  
+`getDOMTrackDuration()`: (Number) Track length, in seconds;  
 `getDOMTimeElapsedElement()`: (Element) the html element displaying the current position;
 
 Note: jQuery is available to use in this scope
