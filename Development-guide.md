@@ -14,7 +14,9 @@ Example: `site_modules/www.youtube.com.js`, `site_modules/play.google.com.js`, e
 `isDOMTrackAvailable()`: (Boolean) flag indicating if the info is available on screen (sometimes the player might be empty if there's no track playing);  
 `getDOMPosition()`: (Number) Track position, in seconds;  
 `getDOMDuration()`: (Number) Track length, in seconds;  
-`getDOMTimeElapsedElement()`: (Element) the html element displaying the current position;  
+`getDOMTimeElapsedElement()`: (Element) the html element displaying the current position;
+
+Note: jQuery is available to use in this scope
 
 ## Lyrics Providers:
 
