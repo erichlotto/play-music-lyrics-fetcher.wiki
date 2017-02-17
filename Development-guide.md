@@ -46,3 +46,5 @@ When a lyric is found, simply call:
 
 If no lyrics are found, call:  
 `onLyricsLoadError(DOMArtist, DOMTrack, "No lyrics found");`
+
+Note: jQuery is available to use in this scope
